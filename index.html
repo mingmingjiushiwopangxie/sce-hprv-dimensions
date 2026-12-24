@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="离线查阅上海科全官网公开的两类 3.5 bar 高压旋转阀外形尺寸，并计算同系列已列数值的差值。">
+  <meta name="theme-color" content="#0b3b3c">
+  <title>SCE HPRV Dimensions｜高压旋转阀公开尺寸速查</title>
+  <link rel="stylesheet" href="./assets/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#lookup">跳到尺寸查阅</a>
+  <header class="site-header">
+    <a class="wordmark" href="#top" aria-label="SCE HPRV Dimensions 首页"><span>SCE</span> HPRV Dimensions</a>
+    <nav aria-label="页内导航">
+      <a href="#lookup">尺寸查阅</a>
+      <a href="#compare">档位差值</a>
+      <a href="#scope">适用边界</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="page-title">
+      <div class="hero-copy">
+        <p class="eyebrow">官网公开尺寸 · 零依赖 · 可离线</p>
+        <h1 id="page-title">先把口径对上，<br><em>再把尺寸查清。</em></h1>
+        <p class="lede">把上海科全官网两类 3.5 bar 高压旋转阀的外形尺寸表整理成可检索的离线工具。可按系列与公称口径查看原始列值，也可比较同一系列任意两个档位的数值差。</p>
+        <div class="brand-note">
+          <p>数据来自 <a href="https://www.shconque.com/a/p-621523480" target="_blank" rel="noopener noreferrer">高压旋转阀 3.5 bar</a> 与 <a href="https://www.shconque.com/a/p-621523484" target="_blank" rel="noopener noreferrer">高压底吹式旋转阀 3.5 bar</a> 的公开产品页。</p>
+          <p>这里只整理公开尺寸表及列间差值，不判断能否安装，也不代替正式外形图、技术协议或选型核算。</p>
+        </div>
+      </div>
+      <div class="hero-facts" aria-label="工具特点">
+        <div><strong>2</strong><span>类公开系列</span></div>
+        <div><strong>14</strong><span>行公开档位</span></div>
+        <div><strong>0</strong><span>运行时依赖</span></div>
+      </div>
+    </section>
+
+    <section id="lookup" class="workspace" aria-labelledby="lookup-title">
+      <div class="section-heading">
+        <div><p class="section-index">01 / 查阅</p><h2 id="lookup-title">选系列与口径</h2></div>
+        <p>字段名按官网原样保留，包括带斜杠、φ 前缀与双星号的标签。单位随每个字段显示。</p>
+      </div>
+      <div class="lookup-form">
+        <label><span>产品系列</span><select id="series-select"></select><small>两类产品分表查阅</small></label>
+        <label><span>公称口径</span><select id="bore-select"></select><small>列表随所选系列变化</small></label>
+        <p class="lookup-hint">选择后立即更新下方字段卡与完整表格。该页面不需要联网，也不会发送查询内容。</p>
+      </div>
+
+      <div class="result-band" aria-live="polite">
+        <div><p class="result-kicker">公开尺寸记录</p><p id="record-title" class="result-summary">正在读取…</p></div>
+        <p id="record-echo" class="envelope-echo"></p>
+      </div>
+      <div id="record-metrics" class="metric-grid" aria-live="polite"></div>
+      <p id="record-note" class="table-note" role="note" hidden></p>
+      <p id="record-source" class="source-line"></p>
+    </section>
+
+    <section id="compare" class="compare-section" aria-labelledby="compare-title">
+      <div class="section-heading">
+        <div><p class="section-index">02 / 差值</p><h2 id="compare-title">比较同系列档位</h2></div>
+        <p>结果为“目标档位减起始档位”。只对同一系列里官网明列的数值列做减法。</p>
+      </div>
+      <div class="compare-controls">
+        <label>起始口径<select id="compare-from"></select></label>
+        <span class="compare-arrow" aria-hidden="true">→</span>
+        <label>目标口径<select id="compare-to"></select></label>
+      </div>
+      <div id="compare-output" class="compare-output" aria-live="polite"></div>
+      <p class="source-line">正数表示目标值更大，负数表示更小，0 表示官网两行该列相同。差值只描述表格数字，不代表安装余量、性能差异或选型结论。</p>
+    </section>
+
+    <section class="models-section" aria-labelledby="table-title">
+      <div class="section-heading">
+        <div><p class="section-index">03 / 全表</p><h2 id="table-title">当前系列完整表</h2></div>
+        <p id="table-intro"></p>
+      </div>
+      <div class="table-wrap">
+        <table class="data-table" aria-labelledby="table-title">
+          <thead><tr id="dimensions-head"></tr></thead>
+          <tbody id="dimensions-body"></tbody>
+        </table>
+      </div>
+      <p id="table-source" class="source-line"></p>
+    </section>
+
+    <section id="scope" class="scope-section" aria-labelledby="scope-title">
+      <div><p class="section-index">04 / 边界</p><h2 id="scope-title">读到数字，<br>也看清口径。</h2></div>
+      <div class="scope-grid">
+        <article><h3>只做公开速查</h3><p>收录官网尺寸表原行列值，提供系列筛选、单档查看与同系列数值差。</p></article>
+        <article><h3>不推断三轴净空</h3><p>官网两张表的列名与适用系列不同，本工具不把不同字母拼成宽、长、高，也不输出“能装下”的结论。</p></article>
+        <article><h3>有歧义就不解释</h3><p>第一张表尾部的 C (kg)、F (kg)、AL (kg)、SS (kg) 未纳入数值字段；M**、B1/B2 (DIN) 等标签保持原样。</p></article>
+        <article><h3>正式图纸优先</h3><p>官网页面会更新，实物也可能按配置变化。采购、制造或安装前请用最新正式外形图与技术协议复核。</p></article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div><strong>SCE HPRV Dimensions</strong><span>公开尺寸速查 · 版本 1.0.0 · 取值 2026-12-24</span></div>
+    <p>代码与原创文档采用 MIT License。官网名称、商标、页面与图纸归各自权利人。本项目不是上海科全官网的在线选型系统。</p>
+  </footer>
+  <noscript><p class="noscript">此离线页面需要启用 JavaScript 才能显示尺寸记录。</p></noscript>
+  <script type="module" src="./src/app.js"></script>
+</body>
+</html>

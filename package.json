@@ -1,0 +1,47 @@
+{
+  "name": "sce-hprv-dimensions",
+  "version": "1.0.0",
+  "description": "Offline lookup and published-column deltas for SCE 3.5 bar high-pressure rotary valve dimensions.",
+  "homepage": "https://github.com/mingmingjiushiwopangxie/sce-hprv-dimensions#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mingmingjiushiwopangxie/sce-hprv-dimensions.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mingmingjiushiwopangxie/sce-hprv-dimensions/issues"
+  },
+  "type": "module",
+  "bin": {
+    "hprv-dim": "./bin/hprv-dim.js"
+  },
+  "files": [
+    "assets",
+    "bin",
+    "CHANGELOG.md",
+    "CONTRIBUTING.md",
+    "docs",
+    "index.html",
+    "LICENSE",
+    "README.md",
+    "src",
+    "tests",
+    "tools"
+  ],
+  "scripts": {
+    "start": "node tools/serve.mjs",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "rotary-valve",
+    "public-dimensions",
+    "offline-first",
+    "zero-dependency",
+    "engineering-reference"
+  ],
+  "license": "MIT",
+  "author": "上海科全工程技术有限公司",
+  "private": false
+}
