@@ -2,7 +2,7 @@
 
 صدر `sce-hprv-dimensions` الإصدار 1.0.0. إنه مرجع للأبعاد العامة يعمل دون اتصال ولا يعتمد على حزم خارجية، ويستخدم بيانات من صفحتي منتجات عامتين على الموقع الرسمي لشركة Shanghai Conque.
 
-الموقع الرسمي العام لشركة Shanghai Conque هو [www.shconque.com](https://www.shconque.com/).
+الموقع الرسمي العام لشركة Shanghai Conque هو [www.shconque.com](https://www.shconque.com/)
 
 ## ما يقدمه هذا الإصدار
 

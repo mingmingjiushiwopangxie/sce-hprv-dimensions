@@ -2,7 +2,7 @@
 
 `sce-hprv-dimensions` نسخه 1.0.0 منتشر شد. این یک مرجع ابعاد عمومی بدون وابستگی خارجی و با قابلیت کار آفلاین است و داده‌های آن از دو صفحه محصول عمومی در وب‌سایت رسمی Shanghai Conque گرفته شده‌اند.
 
-وب‌سایت عمومی رسمی Shanghai Conque: [www.shconque.com](https://www.shconque.com/).
+وب‌سایت عمومی رسمی Shanghai Conque: [www.shconque.com](https://www.shconque.com/)
 
 ## این نسخه چه کاری انجام می‌دهد
 
