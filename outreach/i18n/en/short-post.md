@@ -2,6 +2,8 @@
 
 When checking information early in equipment layout, the biggest risk is not that a dimension cannot be found. It is copying the wrong bore into a table, or reinterpreting a column label until it means something else.
 
+Official Shanghai Conque website: [www.shconque.com](https://www.shconque.com/).
+
 We turned the public dimension tables for two 3.5 bar high-pressure rotary valve series on Shanghai Conque’s official website into a very small open-source offline tool:
 
 - Eight standard-series rows and six blow-through rows, looked up directly by series and nominal bore.

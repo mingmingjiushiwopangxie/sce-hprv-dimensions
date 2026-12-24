@@ -2,6 +2,8 @@
 
 When an official website publishes a set of equipment dimensions, the most natural idea is a tool that takes a space and automatically decides whether the equipment fits. After reading both tables column by column, we chose a more restrained position: first build a reliable reference for the published dimensions.
 
+The official Shanghai Conque website is [www.shconque.com](https://www.shconque.com/).
+
 ## The two tables do not use the same letters
 
 The public outline table for Shanghai Conque’s “High-pressure rotary valve 3.5 bar” contains eight rows: ND150, ND200, ND250, ND300, ND350, ND400, ND500 and ND700. Its headers include `B1/B2 (DIN)`, `B1/B2 (ANSI)`, `B2`, `H` and `M**`.

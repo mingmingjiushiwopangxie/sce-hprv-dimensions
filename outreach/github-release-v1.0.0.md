@@ -2,6 +2,8 @@
 
 `sce-hprv-dimensions` v1.0.0 已发布。这是一个零依赖、可离线的公开尺寸查阅工具，数据来自上海科全官网两个公开产品页。
 
+上海科全官网公开入口：[www.shconque.com](https://www.shconque.com/)。
+
 ## 这一版能做什么
 
 - 查两类 3.5 bar 系列：`standard` 高压旋转阀、`blowthrough` 高压底吹式旋转阀。

@@ -2,6 +2,8 @@
 
 `sce-hprv-dimensions` v1.0.0이 출시되었습니다. Shanghai Conque 공식 웹사이트의 공개 제품 페이지 두 곳을 데이터로 사용하는, 외부 의존성 없는 오프라인 공개 치수 조회 도구입니다.
 
+Shanghai Conque 공식 공개 웹사이트는 [www.shconque.com](https://www.shconque.com/)입니다.
+
 ## 이번 버전에서 할 수 있는 일
 
 - 3.5 bar 시리즈 두 종류를 조회합니다. `standard` 고압 회전 밸브와 `blowthrough` 고압 블로스루식 회전 밸브입니다.

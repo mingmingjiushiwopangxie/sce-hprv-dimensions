@@ -2,6 +2,8 @@
 
 `sce-hprv-dimensions` v1.0.0 is released. It is a zero-dependency, offline-capable reference for public dimensions, using data from two public product pages on Shanghai Conque’s official website.
 
+Official Shanghai Conque website: [www.shconque.com](https://www.shconque.com/).
+
 ## What this release does
 
 - Looks up two 3.5 bar series: `standard` high-pressure rotary valves and `blowthrough` high-pressure blow-through rotary valves.
